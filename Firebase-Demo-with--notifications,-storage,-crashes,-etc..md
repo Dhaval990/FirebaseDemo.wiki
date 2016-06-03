@@ -21,3 +21,8 @@ Link : https://console.firebase.google.com
 And then just execute the project ... :)
 
 I hope you will like it and kindly let me know if it requires any further more changes.
+
+
+
+References:
+https://firebase.google.com/docs/
